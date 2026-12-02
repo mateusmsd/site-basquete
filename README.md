@@ -16,15 +16,15 @@ Benefícios, História e Aula Experimental.
 
  Tecnologias
 
-HTML, CSS e JavaScript puro. Bootstrap 5.3.3 via CDN para o grid e os
+ HTML, CSS e JavaScript puro. Bootstrap 5.3.3 via CDN para o grid e os
 componentes, imagens do Unsplash. Não precisa instalar nada.
 
   Como rodar
 
-git clone https://github.com/mateusmsd/site-basquete.git
+ git clone https://github.com/mateusmsd/site-basquete.git
 cd site-basquete
 
-Depois é só abrir o index.html no navegador. Se preferir um servidor
+ Depois é só abrir o index.html no navegador. Se preferir um servidor
 local: `python -m http.server 8000`.
 
   Arquivos
