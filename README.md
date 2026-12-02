@@ -1,10 +1,10 @@
-# CourtVision
+#CourtVision
 
 Site sobre basquete, pensado para dar vontade de jogar e acompanhar o esporte.
 É uma página só, com quatro seções que trocam sem recarregar: Início,
 Benefícios, História e Aula Experimental.
 
-## O que tem
+##O que tem
 
 - Curiosidades em cards: clica e o fato aparece (os 3,05 m do aro,
   por que a bola é laranja, os 100 pontos do Wilt Chamberlain).
